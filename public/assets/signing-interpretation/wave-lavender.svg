@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="450" height="110" viewBox="0 0 450 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Wave 03 &#194;&#183; lavender" opacity="0.42" clip-path="url(#clip0_0_163)">
+<path id="Vector" d="M0 42.6154C-0.00014842 -0.769274 118.756 103.835 179 68C239.244 32.165 306.695 14 410.752 40.165C514.81 66.3301 410.752 110 410.752 110H0C0 110 0.00014842 86 0 42.6154Z" fill="url(#paint0_linear_0_163)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_163" x1="-2.44829e-05" y1="25" x2="-2.44829e-05" y2="110" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CAB8F5" stop-opacity="0.93"/>
+<stop offset="1" stop-color="#CAB8F5" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_0_163">
+<rect width="450" height="110" fill="white"/>
+</clipPath>
+</defs>
+</svg>

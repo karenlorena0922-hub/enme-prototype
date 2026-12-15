@@ -1,0 +1,18 @@
+/* Figma has no exposed keyframe tracks here. User-authorized calm state motion; activity requires actual speech/audio events. */
+@media(prefers-reduced-motion:no-preference){
+ .audio-transcription.is-active .audio-transcription__pulse--outer{animation:speech-pulse 1500ms ease-in-out infinite}
+ .audio-transcription.is-active .audio-transcription__pulse--inner{animation:speech-pulse 1500ms ease-in-out 150ms infinite}
+ .audio-transcription.has-speech .audio-transcription__waves img{animation:speech-wave 5s ease-in-out infinite alternate}
+ .audio-transcription.has-speech .audio-transcription__waves img:nth-child(2){animation-delay:-1s}
+ .audio-transcription__text{transition:color 180ms ease-out}
+ .speaking-conversation__status{transition:background-color 180ms ease-out}
+ .speaking-conversation__actions>*,.audio-transcription__error{animation:speaking-content-in 180ms ease-out both}
+ @keyframes speaking-content-in{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+ .speaking-sheet .repair-sheet__surface{animation:speaking-sheet-in 300ms ease-out both}
+ .speaking-sheet.is-closing .repair-sheet__surface{animation:speaking-sheet-out 240ms ease-in both}
+ @keyframes speech-pulse{0%,100%{transform:scale(.94);opacity:.7}50%{transform:scale(1.04);opacity:1}}
+ @keyframes speech-wave{from{transform:translateX(-10px)}to{transform:translateX(10px)}}
+ @keyframes speaking-sheet-in{from{transform:translateY(40px);opacity:.6}to{transform:none;opacity:1}}
+ @keyframes speaking-sheet-out{to{transform:translateY(60px);opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){.speaking-conversation *,.speaking-sheet *{animation:none!important;transition:none!important}}

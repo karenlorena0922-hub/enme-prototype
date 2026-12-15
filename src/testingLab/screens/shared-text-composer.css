@@ -1,0 +1,32 @@
+.lab-device__screen:has(.participant-shell:not(.participant-shell--inactive)){display:block;padding:0;background:var(--enme-color-bg-surface)}
+.participant-shell{height:100%;width:100%;display:flex;flex-direction:column;min-height:0;font-family:EnmeOverlayLexend,Lexend,sans-serif}
+.participant-shell__content{flex:1;min-height:0;position:relative;overflow:auto;overscroll-behavior:contain}
+.participant-shell__content>.lab-owner:empty{display:none}
+.participant-shell__history-fallback{padding:0 12px 12px}
+.participant-shell__content:has(.conversation-history:not(.participant-shell__history-fallback .conversation-history))>.participant-shell__history-fallback{display:none}
+.shared-text-composer{flex:none;padding:8px 12px max(12px,env(safe-area-inset-bottom,0px));background:var(--enme-color-bg-surface);position:relative;z-index:40}
+.shared-text-composer form{display:flex;align-items:flex-end;gap:10px;padding:10px;border:1px solid var(--enme-color-decor-glow);border-radius:36px;background:var(--enme-color-bg-surface)}
+.shared-text-composer textarea{flex:1;min-width:0;resize:none;max-height:144px;overflow:auto;border:0;background:transparent;padding:12px 8px;color:var(--enme-color-text-primary);font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;box-sizing:border-box}
+.shared-text-composer textarea::placeholder{color:var(--enme-color-text-secondary);opacity:1}
+.shared-text-composer button{height:48px;width:48px;flex:none;display:grid;place-items:center;border:0;border-radius:24px;background:var(--enme-color-action-primary);cursor:pointer}
+.shared-text-composer button:disabled{background:var(--enme-color-bg-subtle);cursor:default;opacity:1}
+.shared-text-composer button:disabled img{filter:brightness(.45)}
+.shared-text-composer button img{width:20px;height:20px}
+.shared-text-composer textarea:focus-visible,.shared-text-composer button:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:2px;border-radius:24px}
+.shared-text-composer p{margin:4px 8px 0;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}
+@media(prefers-reduced-motion:no-preference){.shared-text-composer form{transition:border-color 180ms ease-out}.shared-text-composer button{transition:background-color 180ms ease-out}}
+@media(prefers-reduced-motion:reduce){.shared-text-composer *{animation:none!important;transition:none!important}}
+
+.participant-shell__content{display:flex;flex-direction:column}
+.participant-shell__content>.signing-preparation,.participant-shell__content>.speaking-conversation,.participant-shell__content>.signing-speech-receiver,.participant-shell__content>.speaking-incoming,.participant-shell__content>.speaking-preparation-waiting{flex:1;min-height:0}
+.participant-shell__history-fallback{flex:0 0 180px;min-height:0;overflow:hidden}
+.participant-shell__history-fallback .conversation-history{height:100%;margin:0;min-height:0}
+.participant-shell:has(.preparation-end)>.shared-text-composer{pointer-events:none}
+
+.participant-shell__content>.signing-preparation{overflow:hidden}
+.participant-shell .positioning-indicators[data-positioning-phase="idle"]{display:none}
+
+.participant-shell .speaking-preparation-waiting>.create-conversation-sheet__button-wrap{width:320px;max-width:100%;margin-top:16px;flex:none}
+
+.participant-shell--inactive,.participant-shell--inactive>.participant-shell__content{display:contents}
+.shared-text-composer button[data-composer-action="apply"]:not(:disabled) img{filter:brightness(0) invert(1)}

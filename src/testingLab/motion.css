@@ -1,0 +1,2 @@
+.lab-scenario,.lab-radio,.lab-nav-item{transition:background-color 180ms ease,border-color 180ms ease,box-shadow 180ms ease}
+@media(prefers-reduced-motion:reduce){.testing-lab *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

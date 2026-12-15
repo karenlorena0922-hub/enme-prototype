@@ -1,0 +1,12 @@
+.speaking-preparation-waiting{height:100%;width:100%;padding:0 12px 20px;background:var(--enme-color-bg-surface);display:flex;flex-direction:column;align-items:center}
+.speaking-preparation-waiting__status{margin:15px 0;background:#e3f4ea;border-radius:12px;padding:4px 8px;display:flex;align-items:center;gap:4px;font:400 24px/30px Kodchasan,sans-serif;text-align:center}
+.speaking-preparation-waiting__status p{margin:0}
+.speaking-preparation-waiting__inline-dots{position:relative;width:48px;height:8px;overflow:hidden;flex:none}
+/* Preserve the original 48px SVG; its actual circles occupy y20–28, the source's 8px inline slot. */
+.speaking-preparation-waiting__inline-dots img{position:absolute;left:0;top:-20px;width:48px;height:48px;display:block}
+.speaking-preparation-waiting__card{position:relative;width:100%;padding-top:8px;border-radius:30px;background:#fafbff;text-align:center}
+.speaking-preparation-waiting__card::after{content:'';position:absolute;inset:0;border:3px solid #96e8edbf;border-radius:30px;pointer-events:none;filter:drop-shadow(0 0 5.5px #87e3e833)}
+.speaking-preparation-waiting__card-content{display:flex;flex-direction:column;align-items:center;padding:20px;gap:10px}
+.speaking-preparation-waiting__card p{margin:0;font:500 28px/36px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary);background:#fff;padding:12px 25px}
+.speaking-preparation-waiting__card-content>img{display:block;width:48px;height:48px}
+.speaking-preparation-waiting__card-content>span{min-height:48px;display:flex;align-items:center;text-align:center;font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}

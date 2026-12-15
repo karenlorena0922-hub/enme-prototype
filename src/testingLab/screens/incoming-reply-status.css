@@ -1,0 +1,24 @@
+/* Original Person speaking/signing card 586:4487; neutral copy until real peer activity exists. */
+.signing-speech-receiver[data-figma-node="592:4518"]>h1{background:var(--enme-color-status-success-bg,#e3f4ea)}
+.incoming-reply-status{position:relative;width:100%;flex:none;padding-top:8px;overflow:hidden;border-radius:30px;background:#fafbff}
+.incoming-reply-status::after{content:'';position:absolute;inset:0;border:3px solid rgba(150,232,237,.75);border-radius:inherit;pointer-events:none}
+.incoming-reply-status__content{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;min-height:158px}
+.incoming-reply-status__label{margin:0;padding:12px 25px;background:var(--enme-color-bg-surface,#fff);font:500 28px/36px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary,#525252);text-align:center;overflow-wrap:anywhere}
+.incoming-reply-status__feedback{display:flex;align-items:center;justify-content:center;min-height:48px;text-align:center}
+.incoming-reply-status__feedback img{display:block;width:48px;height:48px}
+.incoming-reply-status__feedback p{margin:0;font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary,#525252)}
+.signing-speech-receiver>.incoming-reply-status+.conversation-history{margin-top:122px}
+.receiving-activity__label{flex:none;min-height:38px;min-width:208px;margin:15px 0;font:400 24px/30px Kodchasan,sans-serif;background:var(--enme-color-status-success-bg,#e3f4ea)}
+.receiving-activity__label.is-idle{visibility:hidden}
+.receiving-activity__dots{position:relative;display:block;width:48px;height:48px;visibility:hidden}
+.incoming-reply-status.is-active .receiving-activity__dots{visibility:visible}
+.receiving-activity__dots img{position:absolute;inset:0;width:48px;height:48px;opacity:0}
+.receiving-activity__dots img:first-child{opacity:1}
+@media(prefers-reduced-motion:no-preference){
+ .incoming-reply-status.is-active .receiving-activity__dots img{animation:receiving-dot-frame 1200ms steps(1,end) infinite;opacity:0}
+ .incoming-reply-status.is-active .receiving-activity__dots img:nth-child(2){animation-delay:-800ms}
+ .incoming-reply-status.is-active .receiving-activity__dots img:nth-child(3){animation-delay:-400ms}
+ @keyframes receiving-dot-frame{0%,33.332%{opacity:1}33.333%,100%{opacity:0}}
+}
+
+.incoming-reply-status__message{width:100%;margin:0;padding:12px 25px;background:var(--enme-color-status-info-bg,#eaf1ff);border-radius:0 32px 32px 32px;font:500 28px/36px EnmeOverlayLexend,Lexend,sans-serif;color:#13212b;text-align:left;overflow-wrap:anywhere}

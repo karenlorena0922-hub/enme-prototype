@@ -1,0 +1,68 @@
+/* D-REPAIR 746:3021, 746:2911, 755:3048, 811:7610. Native keyboard replaces drawn prototype keys. */
+.repair-review{width:100%;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--enme-color-text-primary)}
+.repair-review__status{background:var(--enme-color-status-info-bg,#eaf1ff)}
+.repair-review.has-uncertainty .repair-review__status{background:var(--enme-color-status-warning-bg,#fff1d6)}
+.repair-review .repair-review__status{min-width:208px;gap:12px;background:var(--enme-color-status-info-bg,#eaf1ff)}
+.repair-review.has-uncertainty .repair-review__status img{display:block;width:48px;height:48px;object-fit:contain}
+.repair-review__card{width:100%;position:relative;min-height:178px;padding:20px 28px;border-radius:30px;background:#fafbff;border:3px solid rgba(150,232,237,.75)}
+.repair-review.has-uncertainty .repair-review__card{min-height:212px;border-width:2px}
+.repair-review__provenance{display:block;font:400 12px/18px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary);margin-bottom:8px}
+.repair-review__message{margin:0;font:500 28px/36px EnmeOverlayLexend,Lexend,sans-serif;color:#13212b;overflow-wrap:anywhere;text-align:left}
+.repair-review.has-uncertainty .repair-review__message{font-size:22px;line-height:28px;color:#1c2938}
+.repair-review__target{display:inline;font:inherit;color:var(--enme-color-status-warning,#7a4b00);background:var(--enme-color-status-warning-bg,#fff1d6);border:0;border-radius:8px;padding:0 6px;min-height:44px;cursor:pointer}
+.repair-review__hint{display:block;text-align:left;border:0;background:transparent;padding:0;margin:10px 0 0;font:400 13px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-status-warning,#7a4b00);cursor:pointer}
+.repair-review__original{width:100%;font:400 13px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}.repair-review__original summary{min-height:44px;display:flex;align-items:center;cursor:pointer}.repair-review__original p{margin:0}
+.repair-review__error{margin:0;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif}
+.repair-review__link{background:transparent;border:0;min-height:44px;padding:8px 12px;color:var(--enme-color-action-primary);font:500 16px/22px EnmeOverlayLexend,Lexend,sans-serif;cursor:pointer}
+.repair-send{flex:1;min-width:0}.repair-send>.create-conversation-sheet__button-wrap{width:100%}.signing-camera .repair-send--uncertain{flex-basis:100%;display:flex;justify-content:center}.signing-camera .repair-send--uncertain>.create-conversation-sheet__button-wrap{flex:0 1 320px}
+.signing-camera.is-repair.has-review>.signing-camera__controls{gap:8px;margin-top:-7px}
+.signing-camera.is-repair.has-review:not(.is-sent)>.signing-camera__viewport{margin-bottom:8px}
+.signing-camera.is-repair.has-review:not(.is-sent)>.signing-camera__viewport.is-live{height:305px}
+.signing-camera.is-repair.has-review:has(.repair-review:not(.has-uncertainty)):not(:has(.repair-review__original))>.signing-camera__viewport,.signing-camera.is-repair.is-sent>.signing-camera__viewport{width:216px;height:305px;align-self:center;margin-inline:auto}
+.repair-sheet{position:absolute;inset:0;z-index:30;display:flex;align-items:flex-end;isolation:isolate;font-family:EnmeOverlayLexend,Lexend,sans-serif}
+.repair-sheet__backdrop{position:absolute;inset:0;background:rgba(23,23,23,.12)}
+.repair-sheet__surface{position:relative;width:calc(100% - 24px);margin:0 12px 8px;max-height:calc(100% - 60px);min-height:470px;overflow-y:auto;overscroll-behavior:contain;border:1px solid #d9e8e5;border-radius:30px 30px 0 0;background:var(--enme-color-bg-surface);box-shadow:0 -6px 20px #1f3d3b26;color:#1c2e30}
+.repair-sheet__handle{height:44px;display:grid;place-items:start center;padding-top:10px;cursor:grab;touch-action:none}.repair-sheet__handle span{display:block;width:46px;height:5px;border-radius:100px;background:#c9d6d1}
+.repair-sheet__content{padding:0 20px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center}
+.repair-sheet__content h2{margin:0;font:500 24px/30px EnmeOverlayLexend,Lexend,sans-serif}.repair-sheet__content>p{margin:0;font:400 16px/22px EnmeOverlayLexend,Lexend,sans-serif;color:#667575}
+.repair-sheet__surface[data-figma-node="755:3048"] .repair-sheet__content{padding-top:70px}
+.repair-sheet__actions{width:100%;display:flex;align-items:center;gap:16px}.repair-sheet__actions>.create-conversation-sheet__button-wrap{flex:1;min-width:0}
+.repair-sheet .create-conversation-sheet__button{font:500 16px/22px EnmeOverlayLexend,Lexend,sans-serif;justify-content:center;padding-inline:12px}.repair-sheet .create-conversation-sheet__button>span{flex:1;text-align:center}
+.repair-sheet input{display:block;width:100%;min-height:64px;border:2px solid #47c7ba;background:#f9fcfc;border-radius:16px;padding:12px;font:400 22px/30px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-primary)}
+.repair-sheet [role="alert"]{color:var(--enme-color-status-warning,#7a4b00)}.repair-sheet__surface[data-figma-node="811:7610"]{min-height:0}.repair-sheet__surface[data-figma-node="811:7610"] .repair-sheet__content{gap:20px}
+.repair-review button:focus-visible,.repair-sheet button:focus-visible,.repair-sheet input:focus-visible,.repair-review summary:focus-visible,.repair-sheet__handle:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:3px}
+
+.signing-camera.is-repair.is-reviewed .signing-camera__video{object-fit:cover}
+.repair-review button.repair-review__hint{min-height:44px}
+.repair-sheet__surface[data-figma-node="755:3048"] .create-conversation-sheet__button--secondary{background:var(--enme-color-status-warning-bg,#fff1d6);color:var(--enme-color-text-primary)}
+.signing-camera.is-repair .create-conversation-sheet__button-wrap:has(img[src*="keyboard"]) .create-conversation-sheet__button--secondary{background:var(--enme-color-bg-surface);border:1px solid #d9e8e5}
+
+.repair-review:not(.has-uncertainty) .repair-review__card{padding:22px 18px 18px}
+.repair-review:not(.has-uncertainty) .repair-review__provenance{position:absolute;top:4px;left:28px;margin:0}
+.repair-review:not(.has-uncertainty) .repair-review__message{padding:12px 25px;background:var(--enme-color-status-info-bg,#eaf1ff);border-radius:32px 0 32px 32px}
+.signing-camera.is-repair.is-sent.has-review>.signing-camera__viewport{align-self:center;margin-inline:auto}
+
+/* Shared review action hierarchy: equal columns, original Enme buttons. */
+.signing-camera.has-review-actions>.signing-camera__controls{flex-wrap:wrap}
+.signing-camera.has-review-actions>.signing-camera__controls>.create-conversation-sheet__button-wrap{flex:1 1 0;min-width:0}
+.signing-camera.has-review-actions>.signing-camera__controls>.create-conversation-sheet__button-wrap>button{width:100%;white-space:nowrap}
+.signing-camera.has-review-actions>.signing-camera__controls>.signing-camera__pause-turn,.signing-camera.has-review-actions>.signing-camera__controls>.signing-camera__send-error{flex-basis:100%}
+
+/* Original keyboard SVG adopts the existing primary-button foreground. */
+.repair-sheet__surface[data-figma-node="755:3048"] .create-conversation-sheet__button--primary .signing-turn__repeat img{filter:brightness(0) invert(1)}
+/* Private correction feedback; delivered message renderers never receive this markup. */
+.repair-review__corrected{font:inherit;color:#005657;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;background:transparent}
+.repair-review__updated{display:flex;align-items:center;gap:6px;margin:12px 0 0;color:#005657;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif}
+.repair-review__updated-check{display:block;flex:none;width:16px;height:16px;background:currentColor;mask:url('/assets/connection/check.svg') center/contain no-repeat;-webkit-mask:url('/assets/connection/check.svg') center/contain no-repeat}
+/* UX Iteration 03: original Enme buttons, consistent accessible review geometry. */
+.signing-camera.has-review-actions>.signing-camera__controls{gap:8px}
+.signing-camera.has-review-actions .create-conversation-sheet__button,
+.signing-preparation .repair-sheet__actions .create-conversation-sheet__button{min-width:44px;min-height:48px;height:48px;padding:0 16px;font:500 16px/22px EnmeOverlayLexend,Lexend,sans-serif;align-items:center;justify-content:center}
+.signing-camera.has-review-actions .create-conversation-sheet__button>span,
+.signing-preparation .repair-sheet__actions .create-conversation-sheet__button>span{min-width:0;text-align:center;white-space:nowrap}
+.signing-preparation .repair-sheet__actions{flex-wrap:wrap;align-items:stretch;gap:8px}
+.signing-preparation .repair-sheet__actions>.create-conversation-sheet__button-wrap{flex:1 1 160px;width:auto;min-width:160px;height:auto}
+.signing-preparation .repair-sheet__actions .signing-turn__repeat{gap:8px}
+.signing-camera.has-review-actions .create-conversation-sheet__button.create-conversation-sheet__button--primary:disabled,
+.signing-camera.has-review-actions .create-conversation-sheet__button.create-conversation-sheet__button--secondary:disabled,
+.signing-preparation .repair-sheet__actions .create-conversation-sheet__button:disabled{opacity:1;background:var(--enme-color-bg-subtle);color:var(--enme-color-text-secondary);border:1px solid var(--enme-color-border-subtle);box-shadow:none}

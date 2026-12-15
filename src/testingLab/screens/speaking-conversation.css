@@ -1,0 +1,88 @@
+/* Original H-CONV voice/review 847:10918 / 958:3720, curved card 925:665. */
+.lab-owner{display:contents}.lab-owner.is-hidden{display:none}
+.lab-device__screen:has(.speaking-conversation),.lab-device__screen:has(.signing-speech-receiver){display:block;padding:0;background:var(--enme-color-bg-surface)}
+.speaking-conversation,.signing-speech-receiver{position:relative;width:100%;height:100%;background:var(--enme-color-bg-surface);font-family:EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-primary);isolation:isolate}
+.speaking-conversation__base,.signing-speech-receiver{display:flex;flex-direction:column;align-items:center;padding:0 12px 20px;height:100%;overflow-y:auto}
+.speaking-conversation__status,.signing-speech-receiver>h1{font:400 24px/30px Kodchasan,sans-serif;flex:none;min-width:208px;margin:15px 0;background:var(--enme-color-status-info-bg,#eaf1ff)}
+.speaking-conversation__status:has(+.audio-transcription.is-active){background:var(--enme-color-status-success-bg,#e3f4ea)}
+.speaking-conversation__status.is-uncertain{min-width:244px;background:var(--enme-color-status-warning-bg,#fff1d6);gap:12px}
+.speaking-conversation .speaking-conversation__status{background:var(--enme-color-status-info-bg,#eaf1ff)}
+.speaking-conversation .speaking-conversation__status:has(+.audio-transcription.is-active){background:var(--enme-color-status-success-bg,#e3f4ea)}
+.speaking-conversation .speaking-conversation__status.is-uncertain{background:var(--enme-color-status-warning-bg,#fff1d6)}
+.speaking-conversation .speaking-conversation__status img{width:48px;height:48px;object-fit:contain}
+.audio-transcription{position:relative;width:416px;height:329px;max-width:100%;flex:none;isolation:isolate;text-align:left}
+.audio-transcription__surface{position:absolute;left:0;top:0;display:block;width:416px;height:329px;pointer-events:none}
+.audio-transcription__label{position:absolute;top:18px;left:20px;right:20px;font:500 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:#4d7073}
+.audio-transcription__text{position:absolute;left:22px;right:22px;top:57px;max-height:154px;overflow-y:auto;overflow-wrap:anywhere;margin:0;z-index:2;font:500 23px/1.32 EnmeOverlayLexend,Lexend,sans-serif;text-align:left;color:var(--enme-color-text-primary)}
+.audio-transcription__interim{color:rgba(38,48,64,.72)}
+.audio-transcription__final{color:var(--enme-color-text-primary,#171717)}
+.audio-transcription__waves{position:absolute;top:216px;left:0;width:416px;height:100px;overflow:hidden;opacity:.17;pointer-events:none}
+.audio-transcription__waves img{position:absolute;left:0;top:16px;display:block;width:450px;height:110px}.audio-transcription__waves img:nth-child(2){top:17px}.audio-transcription__waves img:nth-child(3){top:22px}
+.audio-transcription__mic{position:absolute;left:160px;top:218.78px;width:96px;height:96px;border:1px solid #687f78;border-radius:62px;background:transparent;padding:0;display:grid;place-items:center;z-index:3;cursor:pointer;filter:drop-shadow(0 4px 7px #0a453d1a)}
+.audio-transcription__mic img{position:absolute;display:block;pointer-events:none}
+.audio-transcription__glass{width:70.08px;height:70.08px;left:12px;top:13px}
+.audio-transcription__glyph{width:19.72px;height:30.7px;left:38px;top:32px}
+.audio-transcription__pulse--outer{width:74.88px;height:74.88px;left:10.56px;top:10.56px}.audio-transcription__pulse--inner{width:67.2px;height:67.2px;left:14.4px;top:14.4px}
+.audio-transcription.is-active .audio-transcription__mic{border-color:transparent}
+.audio-transcription__hint{position:absolute;top:182px;left:22px;min-height:44px;padding:0;background:transparent;border:0;font:400 13px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-status-warning,#7a4b00);z-index:3;cursor:pointer}
+.audio-transcription:has(.audio-transcription__hint) .audio-transcription__text{max-height:124px}
+.speaking-conversation__actions{display:flex;justify-content:space-between;width:100%;gap:100px;flex:none;margin-top:-20px;z-index:4;pointer-events:none}.speaking-conversation__actions .create-conversation-sheet__button-wrap{width:141px;flex:1;min-width:0;pointer-events:auto}.speaking-conversation__actions .create-conversation-sheet__button{font:500 16px/22px EnmeOverlayLexend,Lexend,sans-serif;padding-inline:8px}
+.speaking-conversation__provenance{margin:8px 0 0;font:400 12px/18px EnmeOverlayLexend,Lexend,sans-serif;text-align:center;color:var(--enme-color-text-secondary)}
+.speaking-conversation__actions .create-conversation-sheet__button{justify-content:center}
+.speaking-conversation__actions .create-conversation-sheet__button>span{flex:0 1 auto;text-align:center}
+.speaking-conversation__actions .create-conversation-sheet__button>img{flex:none}
+.speaking-conversation__actions{min-height:56px}
+.speaking-conversation__actions--ready,.speaking-conversation__actions--error{justify-content:center;gap:8px}
+.speaking-conversation__type{pointer-events:auto;min-height:44px;padding:4px 12px;border:0;background:transparent;color:var(--enme-color-action-primary);font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;cursor:pointer}
+.audio-transcription__error{position:absolute;left:22px;right:22px;top:57px;max-height:154px;overflow-y:auto;color:var(--enme-color-text-primary);z-index:2}
+.audio-transcription__error p{margin:0 0 12px;font:500 23px/1.32 EnmeOverlayLexend,Lexend,sans-serif}
+.audio-transcription__error span{display:block;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}
+.speaking-conversation__base>.conversation-history{margin-top:4px}
+.speaking-conversation__edit{display:flex;gap:20px;flex:none;justify-content:center}.speaking-conversation__edit button{min-height:44px;border:0;background:transparent;color:var(--enme-color-action-primary);font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;cursor:pointer}
+.speaking-conversation__error{margin:8px 0 0;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-status-warning,#7a4b00)}
+.speaking-conversation__sent{width:100%;margin-top:35px}
+.signing-speech-receiver__card{border:3px solid rgba(150,232,237,.75);border-radius:30px;background:#fafbff;padding:24px 16px 16px;width:100%;margin:0 0 12px}
+.signing-speech-receiver__card p{margin:0;border-radius:0 32px 32px 32px;background:#eaf1ff;padding:12px 25px;font:500 28px/36px EnmeOverlayLexend,Lexend,sans-serif;color:#13212b;overflow-wrap:anywhere;text-align:left}
+.signing-speech-receiver>.create-conversation-sheet__button-wrap{width:320px;margin-top:16px}.signing-speech-receiver>p{font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;text-align:center}
+.speaking-sheet .repair-sheet__surface{min-height:0}.speaking-sheet .repair-sheet__content{gap:16px}
+.speaking-sheet .repair-sheet__surface:has(.audio-transcription){min-height:639px}
+.speaking-sheet .audio-transcription.is-compact{width:320px;height:227px;max-width:none}
+.audio-transcription.is-compact .audio-transcription__surface{width:320px;height:227px}
+.audio-transcription.is-compact .audio-transcription__mic{left:112px;top:132.96px}
+.audio-transcription.is-compact .audio-transcription__label{font-size:12px}
+.audio-transcription.is-compact .audio-transcription__text{font-size:28px;line-height:40px;max-height:80px}
+.audio-transcription.is-compact .audio-transcription__waves{top:103px;width:320px;height:126px;opacity:.46}
+.speaking-sheet textarea{width:100%;height:100px;border:2px solid #47c7ba;border-radius:16px;padding:12px;background:#f9fcfc;color:#172b30;font:400 22px/30px EnmeOverlayLexend,Lexend,sans-serif;resize:vertical}
+.speaking-sheet.is-permission{align-items:center;justify-content:center}.speaking-sheet.is-permission .repair-sheet__surface{width:350px;margin:0;border-radius:24px;background:var(--enme-color-camera-surface,#e0f1e9);padding:24px 0}
+.speaking-sheet.is-permission .repair-sheet__handle{display:none}
+.speaking-conversation button:focus-visible,.signing-speech-receiver button:focus-visible,.speaking-sheet textarea:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:3px}
+
+.speaking-conversation .preview-status-bar,.signing-speech-receiver .preview-status-bar{width:100%!important;max-width:421px}
+.audio-transcription:has(.audio-transcription__hint) .audio-transcription__label{color:var(--enme-color-status-warning,#7a4b00)}
+
+/* H-CONV-26 1015:4304 / H-CONV-28 1015:4321: stable original action slots. */
+.speaking-conversation .audio-transcription:not(.is-compact){height:321px}
+.speaking-conversation .audio-transcription:not(.is-compact) .audio-transcription__surface{width:416px;height:321px}
+.speaking-conversation .audio-transcription:not(.is-compact) .audio-transcription__mic{top:225px}
+.speaking-conversation .audio-transcription:not(.is-compact) .audio-transcription__waves{top:177.89px;height:127px;opacity:.46}
+.speaking-conversation .audio-transcription:not(.is-compact) .audio-transcription__waves img:nth-child(2){top:22px}
+.speaking-conversation .audio-transcription:not(.is-compact) .audio-transcription__waves img:nth-child(3){top:13px}
+.speaking-conversation .audio-transcription:not(.is-compact) .audio-transcription__text{left:18.16px;right:auto;width:372px;top:51.89px;font:400 28px/40px EnmeOverlayLexend,Lexend,sans-serif}
+.speaking-conversation .audio-transcription__final{color:#263040}
+.speaking-conversation .speaking-conversation__actions{position:relative;height:68px;min-height:68px;margin-top:-17px;justify-content:center;align-items:center;gap:107px}
+.speaking-conversation .speaking-conversation__actions .create-conversation-sheet__button-wrap{width:141px;flex:0 0 141px;min-height:56px}
+.speaking-conversation .speaking-conversation__actions .create-conversation-sheet__button{height:48px;white-space:nowrap}
+.speaking-conversation__restart{display:flex;align-items:center;justify-content:center;gap:8px}
+.speaking-conversation__restart img{display:block;flex:none}
+.speaking-conversation .speaking-conversation__actions .create-conversation-sheet__button--primary:disabled{background:var(--enme-color-bg-surface);color:var(--enme-color-text-disabled,#737373);opacity:.52;box-shadow:none}
+.speaking-conversation__alternatives{position:absolute;top:21px;left:calc(50% - 53.5px);width:107px;height:44px;display:flex;align-items:center;justify-content:center;pointer-events:auto}
+.speaking-conversation__alternatives .speaking-conversation__type{font-size:12px;line-height:16px;padding:4px;max-width:100%}
+
+.speaking-conversation .audio-transcription__mic{border-color:transparent}
+.speaking-conversation .speaking-conversation__status{min-width:0;min-height:38px}
+.speaking-conversation[data-speaking-view="review"] .speaking-conversation__status{min-width:207px}
+.speaking-conversation .speaking-conversation__status .speaking-conversation__dots{width:48px;height:8px;object-fit:contain}
+
+/* Retain genuine finalized text after an interrupted resumed utterance, within the original card. */
+.speaking-conversation .audio-transcription.has-preserved-text:not(.is-compact) .audio-transcription__error{top:18px;max-height:92px}
+.speaking-conversation .audio-transcription.has-preserved-text:not(.is-compact) .audio-transcription__text{top:128px;max-height:88px}

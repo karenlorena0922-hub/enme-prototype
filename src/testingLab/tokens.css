@@ -1,0 +1,3 @@
+/* Brand: Figma 1384:2, 1392:2; surface/type roles: docs/design.md.
+   Lavender is a dashboard reference accent, not a newly claimed brand token. */
+.testing-lab{--lab-canvas:#fbf8f2;--lab-surface:#fff;--lab-ink:#171717;--lab-muted:#525252;--lab-teal:#005657;--lab-mint:#75e0bf;--lab-soft:#e4eee9;--lab-line:#e4e5e2;--lab-lavender:#eee8f7;--lab-purple:#655284;font:400 16px/1.5 Lexend,Arial,sans-serif;color:var(--lab-ink);background:var(--lab-canvas)}

@@ -1,0 +1,5 @@
+.lab-device-column--speaking .lab-device__screen:has(.speaking-brand){display:block;padding:0;background:#000}
+.speaking-brand{position:relative;width:100%;height:100%;overflow:hidden;background:#000}
+.speaking-brand__composition{position:absolute;left:calc(50% + 2px);top:calc(269 / 956 * 100%);transform:translateX(-50%);width:253px;height:349px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:33px}
+.speaking-brand__symbol{width:221.52px;height:202.074px;flex:none}.speaking-brand__wordmark{width:198.061px;height:34.1474px;flex:none}
+.speaking-brand img{display:block;max-width:none}

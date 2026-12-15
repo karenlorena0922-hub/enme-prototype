@@ -1,0 +1,12 @@
+/* Header/status remain stable; QR pixels never transform or fade. */
+.display-qr__body{isolation:isolate}
+.display-qr{animation:qr-surface-in 300ms ease-out backwards}
+@keyframes qr-surface-in{from{background-color:var(--enme-color-bg-canvas)}to{background-color:var(--enme-color-bg-surface)}}
+.display-qr h1{animation:qr-title-settle 300ms cubic-bezier(.2,.8,.2,1) backwards}
+.display-qr__introduction{animation:qr-copy-enter 360ms 50ms cubic-bezier(.2,.8,.2,1) backwards}
+.display-qr__card{position:relative}.display-qr__card::before{content:'';position:absolute;inset:-1px;border:1px solid var(--enme-color-action-primary);border-radius:24px;pointer-events:none;animation:qr-frame-settle 360ms cubic-bezier(.2,.8,.2,1) backwards}
+.display-qr__information,.display-qr__demo{animation:qr-copy-enter 300ms 120ms ease-out backwards}
+@keyframes qr-title-settle{from{transform:translateY(6px);opacity:.65}to{transform:none;opacity:1}}
+@keyframes qr-copy-enter{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
+@keyframes qr-frame-settle{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.display-qr,.display-qr h1,.display-qr__introduction,.display-qr__information,.display-qr__demo,.display-qr__card::before{animation:none}}

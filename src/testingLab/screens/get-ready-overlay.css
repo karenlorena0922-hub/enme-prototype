@@ -1,0 +1,15 @@
+.get-ready{position:absolute;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+.get-ready__backdrop{position:absolute;inset:0;background:rgb(0 0 0 / 25%)}
+.get-ready__sheet{position:relative;display:flex;flex-direction:column;align-items:center;width:calc(100% - 21px);height:745px;max-height:calc(100% - 52px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain;border-radius:28px 28px 0 0;background:#e9f2ee;box-shadow:0 4px 8px 3px #00000026,0 1px 3px #0000004d;padding-bottom:env(safe-area-inset-bottom,0px)}
+.get-ready__handle{height:36px;min-height:36px;width:100%;display:grid;place-items:center;touch-action:none;cursor:grab}.get-ready__handle span{width:32px;height:4px;border-radius:100px;background:var(--enme-color-decor-glow)}
+.get-ready__handle:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:-5px;border-radius:28px}
+.get-ready__content{display:flex;flex-direction:column;align-items:center;gap:15px;width:100%;padding:0 20px 17px}
+.get-ready__illustration{display:block;width:100%;height:275px;object-fit:contain;flex:none;pointer-events:none}
+.get-ready__copy{display:flex;flex-direction:column;gap:10px;padding:0 20px;text-align:center;color:#000;width:100%}
+.get-ready h1{margin:0;font:600 24px/30px EnmeOverlayKodchasan,Kodchasan,sans-serif;text-box-trim:trim-both;text-box-edge:cap alphabetic}
+.get-ready__copy p{margin:0;font:300 16px/24px EnmeOverlayLexend,Lexend,sans-serif}
+.get-ready__instructions{display:flex;flex-direction:column;gap:12px;width:100%}
+.get-ready__instruction{display:flex;align-items:center;justify-content:center;width:100%;min-height:68px;padding:10px 32px;gap:20px;border-radius:35px;background:var(--enme-color-bg-subtle)}
+.get-ready__instruction p{margin:0;flex:1;min-width:0;font:600 16px/20px EnmeOverlayKodchasan,Kodchasan,sans-serif;text-align:center;color:#000}
+.get-ready__icon{width:48px;height:48px;display:grid;place-items:center;flex:none}.get-ready__icon img{display:block;width:48px;height:48px}.get-ready__instruction:first-child img{width:24px;height:24px}
+.get-ready .create-conversation-sheet__button{font-family:EnmeOverlayLexend,Lexend,sans-serif}.get-ready .create-conversation-sheet__button span{flex:1;text-align:center}

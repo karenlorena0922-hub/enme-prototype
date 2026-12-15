@@ -1,0 +1,34 @@
+/* 133:3033: adapt 445px source to the shared 440×956 screen without scaling its assets. */
+.lab-device__screen:has(.qr-introduction){display:block;padding:0;background:var(--enme-color-bg-surface);gap:0;container:signing-qr-intro / size}
+.qr-introduction{box-sizing:border-box;width:100%;height:100%;padding:0 12px calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;overflow-y:auto;overscroll-behavior:contain;background:var(--enme-color-bg-surface);color:var(--enme-color-text-primary)}
+.qr-introduction .qr-introduction__header{height:59px;flex:none}
+.qr-introduction>.preview-status-bar{width:100%}
+.qr-introduction .preview-status-bar>img{width:100%;height:auto}
+/* Keep the existing live clock, masking the complete outlined source time at narrower widths. */
+.qr-introduction .preview-status-bar__time{left:0;top:0;min-width:88px;height:52px;padding:22px 0 0 24px}
+.qr-introduction .qr-introduction__back{top:5.5px;left:-6.5px;width:48px;height:48px;display:grid;place-items:center;padding:0}
+.qr-introduction__back img{width:35px;height:35px;display:block}
+.qr-introduction__back:hover{background:var(--enme-color-bg-subtle)}
+.qr-introduction__back:active{box-shadow:inset 0 2px 3px #0029261c}
+.qr-introduction__body{width:100%;display:flex;flex-direction:column;align-items:center;gap:13px;padding:34px 0;flex:none}
+.qr-introduction h1{margin:0;font:600 40px/44px EnmeOverlayKodchasan,Kodchasan,sans-serif;text-align:center;color:#000}
+.qr-introduction h1:focus{outline:none}
+.qr-introduction__subtitle{margin:0;min-height:90px;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;font:400 24px/30px Kodchasan,sans-serif;color:#000}
+.qr-introduction__cards{width:100%;padding:10px;display:flex;flex-direction:column;gap:10px}
+.qr-introduction__card{min-height:144px;display:flex;align-items:center;justify-content:center;gap:8px;padding:20px;background:var(--enme-color-bg-subtle);border-radius:12px}
+.qr-introduction__card--second{min-height:194px;gap:16px}
+.qr-introduction__icon{width:55px;height:55px;flex:none;display:grid;place-items:center}
+.qr-introduction__icon img{display:block;max-width:none}
+.qr-introduction__card-copy{flex:1;min-width:0;padding:0 8px;display:flex;flex-direction:column;gap:4px;text-align:left}
+.qr-introduction__card--second .qr-introduction__card-copy{padding:0}
+.qr-introduction__card h2{margin:0;font:500 22px/30px EnmeOverlayLexend,Lexend,sans-serif}
+.qr-introduction__card p{margin:0;font:400 16px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}
+.qr-introduction__actions{display:flex;flex-direction:column;align-items:center;gap:5px;flex:none}
+.qr-introduction .create-conversation-sheet__button{font-family:EnmeOverlayLexend,Lexend,sans-serif;position:relative;box-shadow:0 2px 3px #0029261c}
+.qr-introduction .create-conversation-sheet__button--secondary{box-shadow:none}
+.qr-introduction .create-conversation-sheet__button span{flex:1;text-align:center}
+.qr-introduction .create-conversation-sheet__button::before{content:'';position:absolute;inset:-4px;border-radius:16px}
+.qr-introduction .create-conversation-sheet__button:hover{filter:brightness(.97)}
+.qr-introduction .create-conversation-sheet__button:active{box-shadow:inset 0 2px 3px #0029261c}
+.qr-introduction__notice{margin:12px 20px 0;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary);text-align:center}
+@container signing-qr-intro (max-height:880px){.qr-introduction__body{padding:20px 0}.qr-introduction__subtitle{min-height:60px}}

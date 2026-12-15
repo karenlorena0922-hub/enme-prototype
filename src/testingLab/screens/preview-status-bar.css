@@ -1,0 +1,11 @@
+.preview-status-bar{position:relative;width:416px;height:52px;flex:none;background:var(--enme-color-bg-surface);isolation:isolate}
+.preview-status-bar>img{display:block;width:416px;height:52px}
+/* Source Time slot: left 24, top 22, 14/20. Opaque local clock covers the source's static 9:30 paths. */
+.preview-status-bar__time{position:absolute;left:24px;top:22px;min-width:64px;height:20px;text-align:left;background:var(--enme-color-bg-surface);color:#1d1b20;font:500 14px/20px Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.preview-native-safe-area{height:env(safe-area-inset-top,0px);flex:none}
+.preview-status-bar--parts .preview-status-bar__parts{position:absolute;inset:0;display:block}
+.preview-status-bar--parts .preview-status-bar__parts img{position:absolute;display:block;max-width:none}
+.preview-status-bar--parts .preview-status-bar__cutout{left:calc(50% - 12px);top:18px;width:24px;height:24px}
+.preview-status-bar--parts .preview-status-bar__wifi{right:53px;top:25px;width:17px;height:17px}
+.preview-status-bar--parts .preview-status-bar__signal{right:37px;top:25px;width:17px;height:17px}
+.preview-status-bar--parts .preview-status-bar__battery{right:24px;top:26px;width:8px;height:15px}

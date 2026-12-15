@@ -1,0 +1,16 @@
+/* The header remains mounted. Titles, art and check share the verified state transition. */
+.connection-screen{transition:background-color 300ms ease-out}
+.connection-screen__content{animation:connection-content-in 300ms ease-out both}
+.connection-screen.is-connected .connection-screen__content{animation:none}
+/* Source heading y139 → y353.5; preserve the header and move the shared title slot. */
+.connection-screen.is-connected .connection-screen__heading{animation:connection-heading-confirm 300ms ease-out both}
+.connection-screen__art{animation:connection-art-in 300ms ease-out both}
+.connection-screen__dots img{animation:connection-dot-cycle 1200ms ease-out infinite;opacity:0}
+.connection-screen__dots img:nth-child(2){animation-delay:400ms}.connection-screen__dots img:nth-child(3){animation-delay:800ms}
+.connection-screen__check{transition:background-color 200ms ease-out,border-color 200ms ease-out;animation:connection-check-in 300ms ease-out both}
+@keyframes connection-content-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes connection-heading-confirm{from{opacity:.5;transform:translateY(-214.5px)}to{opacity:1;transform:none}}
+@keyframes connection-art-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes connection-check-in{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+@keyframes connection-dot-cycle{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.connection-screen,.connection-screen *{animation:none!important;transition:none!important}.connection-screen__dots img{opacity:0}.connection-screen__dots img:first-child{opacity:1}}

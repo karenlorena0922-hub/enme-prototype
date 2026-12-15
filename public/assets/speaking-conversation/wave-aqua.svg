@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="450" height="110" viewBox="0 0 450 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Wave 01 &#194;&#183; aqua" opacity="0.46">
+<path id="Vector" d="M0 55C53.5714 45 121 132 200 53C311 -22 339.286 40 450 53V110H0V55Z" fill="url(#paint0_linear_0_167)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_167" x1="0" y1="43.6213" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7EDFEB" stop-opacity="0.93"/>
+<stop offset="1" stop-color="#7EDFEB" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

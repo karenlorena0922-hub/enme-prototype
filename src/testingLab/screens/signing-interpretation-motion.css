@@ -1,0 +1,11 @@
+.signing-turn__card{animation:signing-card-enter 350ms ease-out both}
+.signing-turn.is-interpreting .signing-turn__waves img{animation:signing-wave-drift 5s ease-in-out infinite alternate}
+.signing-turn.is-interpreting .signing-turn__waves img:nth-child(2){animation-duration:6.5s;animation-direction:alternate-reverse}
+.signing-turn.is-interpreting .signing-turn__waves img:nth-child(3){animation-duration:7s}
+.signing-turn.is-interpreting .signing-turn__border{animation:signing-glow 2.4s ease-in-out infinite alternate}
+.signing-camera.is-turn>.signing-camera__viewport{animation:signing-preview-settle 350ms ease-out both}
+@keyframes signing-card-enter{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes signing-preview-settle{from{transform:translateY(-16px)}to{transform:none}}
+@keyframes signing-wave-drift{from{transform:translateX(-12px)}to{transform:translateX(8px)}}
+@keyframes signing-glow{from{opacity:.6}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.signing-turn *, .signing-camera.is-turn>.signing-camera__viewport{animation:none!important;transition:none!important}}

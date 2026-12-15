@@ -1,0 +1,14 @@
+@media(prefers-reduced-motion:no-preference){
+ .repair-sheet__surface{animation:repair-sheet-enter 320ms cubic-bezier(.2,.7,.2,1) both;transform:translateY(var(--sheet-drag,0px));transition:transform 240ms ease-out}
+ .repair-sheet__surface.is-entered{animation:none}
+ .repair-sheet__surface.is-dragging{transition:none;animation:none}
+ .repair-sheet.is-closing .repair-sheet__surface{animation:repair-sheet-exit 240ms ease-in both}
+ .repair-sheet__backdrop{animation:repair-backdrop 240ms ease-out both}
+ .repair-sheet.is-closing .repair-sheet__backdrop{animation-direction:reverse}
+ .repair-review__message{animation:repair-text-settle 250ms ease-out both}
+ @keyframes repair-sheet-enter{from{transform:translateY(100%)}to{transform:translateY(var(--sheet-drag,0px))}}
+ @keyframes repair-sheet-exit{to{transform:translateY(110%)}}
+ @keyframes repair-backdrop{from{opacity:0}to{opacity:1}}
+ @keyframes repair-text-settle{from{opacity:.65;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.repair-sheet *,.repair-review *{animation:none!important;transition:none!important}}

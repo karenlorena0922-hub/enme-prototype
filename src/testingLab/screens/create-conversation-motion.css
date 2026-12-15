@@ -1,0 +1,10 @@
+.signing-create__sheet{transform:translateY(var(--sheet-drag,0px));transition:transform 200ms ease-out;animation:signing-create-in 330ms ease-out backwards}
+.signing-create__backdrop{animation:signing-backdrop-in 330ms ease-out both}
+.signing-create__sheet.is-dragging{transition:none;cursor:grabbing}
+.signing-create.is-closing .signing-create__sheet{animation:signing-create-out 240ms ease-in both}
+.signing-create.is-closing .signing-create__backdrop{animation:signing-backdrop-out 240ms ease-in both}
+@keyframes signing-create-in{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@keyframes signing-create-out{to{transform:translateY(100%)}}
+@keyframes signing-backdrop-in{from{opacity:0}to{opacity:1}}
+@keyframes signing-backdrop-out{to{opacity:0}}
+@media(prefers-reduced-motion:reduce){.signing-create__sheet,.signing-create__backdrop,.signing-create.is-closing .signing-create__sheet,.signing-create.is-closing .signing-create__backdrop{animation:none;transition:none}.signing-create__sheet.is-dragging{transform:none}}

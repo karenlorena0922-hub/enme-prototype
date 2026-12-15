@@ -1,0 +1,43 @@
+/* 124:2070: content-sized adaptation of the approved sheet, not a new screen. */
+@font-face{font-family:EnmeOverlayKodchasan;src:url('/assets/fonts/Kodchasan-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:EnmeOverlayLexend;src:url('/assets/fonts/Lexend-Variable.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
+.signing-create{position:absolute;inset:0;z-index:20;display:flex;align-items:flex-end;isolation:isolate}
+.signing-create__backdrop{position:absolute;inset:0;background:rgba(23,23,23,.06)}
+.signing-create__sheet{position:relative;width:100%;max-height:min(748px,calc(100% - 52px - env(safe-area-inset-top,0px)));overflow-y:auto;overscroll-behavior:contain;border-radius:28px 28px 0 0;background:var(--enme-color-bg-subtle,#e4eee9);box-shadow:0 4px 8px 3px #00000026,0 1px 3px #0000004d;color:var(--enme-color-text-primary)}
+.signing-create__handle{height:44px;display:grid;place-items:center;touch-action:none;cursor:grab;flex:none}
+.signing-create__handle span{width:32px;height:4px;border-radius:100px;background:var(--enme-color-decor-glow)}
+.signing-create__handle:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:-5px;border-radius:28px}
+.signing-create__content{display:flex;flex-direction:column;align-items:center;gap:15px;padding:0 20px calc(24px + env(safe-area-inset-bottom,0px))}
+.signing-create__illustration{display:block;width:100%;height:275px;object-fit:contain;flex:none;pointer-events:none}
+.signing-create__copy{padding:0 20px;text-align:center;display:flex;flex-direction:column;gap:10px;width:100%}
+.signing-create__copy h2{margin:0;font:600 24px/30px EnmeOverlayKodchasan,Kodchasan,sans-serif}
+.signing-create__copy p{margin:0;font:300 16px/24px EnmeOverlayLexend,Lexend,sans-serif}
+.signing-create__actions{display:flex;flex-direction:column;gap:5px;align-items:center}
+.signing-create .create-conversation-sheet__button span{flex:1;text-align:center}
+.signing-create .create-conversation-sheet__button{position:relative;font-family:EnmeOverlayLexend,Lexend,sans-serif}
+.signing-create .create-conversation-sheet__button::before{content:'';position:absolute;inset:-4px;border-radius:16px}
+.signing-create .create-conversation-sheet__button:hover{filter:brightness(.97)}
+.signing-create .create-conversation-sheet__button:active{box-shadow:inset 0 2px 3px #0029261c}
+.signing-create__pending{margin:0;text-align:center;font:300 14px/20px Lexend,sans-serif;color:var(--enme-color-text-secondary)}
+
+/* Shared conversation-option surfaces, leading icons and copy alignment. */
+.signing-create__options{display:flex;flex-direction:column;gap:12px;width:100%}
+.signing-create__option{display:flex;align-items:center;gap:16px;width:100%;padding:16px 20px;border:1px solid var(--enme-color-border-subtle);border-radius:24px;background:var(--enme-color-bg-surface);color:var(--enme-color-text-primary);text-align:left;font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;cursor:pointer}
+.signing-create__option-copy{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.signing-create__option strong{font:500 18px/24px EnmeOverlayLexend,Lexend,sans-serif}
+.signing-create__option-copy>span{color:var(--enme-color-text-secondary)}
+.signing-create__option>img{flex:none;box-sizing:content-box;padding:8px;border-radius:12px;background:var(--enme-color-action-primary)}
+/* Leading icons share size and alignment; only the active option has a chevron. */
+.signing-create__option--person{position:relative}
+.signing-create__option--person .signing-create__option-copy{padding-right:24px}
+.signing-create__option>.signing-create__connection-icon{position:relative;display:block;flex:0 0 40px;align-self:center;width:40px;height:40px;padding:0;overflow:hidden;border-radius:0;background:transparent}
+.signing-create__connection-icon>img{display:block;width:100%;height:100%;max-width:none;object-fit:contain}
+/* Alpha-core bounds plus 8 source pixels of breathing room; preserve original PNG. */
+.signing-create__connection-icon--person>img{position:absolute;width:134.26124%;height:134.26124%;left:-16.43469%;top:-16.70236%}
+.signing-create__option>.signing-create__chevron{position:absolute;top:50%;right:20px;transform:translateY(-50%);width:12px;height:12px;padding:0;border-radius:0;background:transparent;opacity:.55}
+.signing-create__option--unavailable>.signing-create__connection-icon{opacity:.55}
+.signing-create__option:hover:not(:disabled){border-color:var(--enme-color-action-primary)}
+.signing-create__option:active:not(:disabled){box-shadow:inset 0 2px 3px #0029261c}
+.signing-create__option:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:3px}
+.signing-create__option--unavailable{background:var(--enme-color-bg-subtle);cursor:not-allowed;opacity:1}
+.signing-create__option-copy>.signing-create__soon{align-self:flex-start;padding:4px 12px;border-radius:12px;background:var(--enme-color-bg-surface);font:500 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}

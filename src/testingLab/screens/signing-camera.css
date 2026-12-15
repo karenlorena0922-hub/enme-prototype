@@ -1,0 +1,29 @@
+.signing-camera{width:100%;display:flex;flex-direction:column;align-items:center;gap:15px;flex:none;color:var(--enme-color-text-primary)}
+.signing-camera__title{display:flex;align-items:center;justify-content:center;min-height:48px;margin:15px 0 0;font:500 22px/30px EnmeOverlayLexend,Lexend,sans-serif;text-align:center}.signing-camera__title:focus{outline:none}
+.signing-camera__viewport{position:relative;width:100%;height:332px;flex:none;border-radius:12px;background:#dadada;overflow:hidden;isolation:isolate}
+.signing-camera__video{display:block;width:100%;height:100%;object-fit:contain;transform:scaleX(-1);opacity:0}
+.signing-camera__viewport.is-live{background:var(--enme-color-bg-surface);border-radius:var(--enme-radius-card,24px)}
+.signing-camera[data-camera-phase="live"][data-signing-phase="ready"]{gap:var(--enme-space-8,8px)}
+.signing-camera__controls .create-conversation-sheet__button:not(:has(>img)){justify-content:center}
+.signing-camera__controls .create-conversation-sheet__button:not(:has(>img))>span{flex:1;text-align:center}
+.signing-camera__viewport.is-live .signing-camera__video{opacity:1}
+.signing-camera__placeholder{position:absolute;inset:0;margin:auto;width:min(350px,100%);height:330px;padding:20px 20px 80px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;border-radius:24px;background:var(--enme-color-camera-surface,#e0f1e9);text-align:center}
+.signing-camera__viewport[data-camera-phase="blocked"] .signing-camera__placeholder,.signing-camera__viewport[data-camera-phase="paused"] .signing-camera__placeholder{inset:12px 0 80px;height:auto;min-height:128px;padding:20px}
+.signing-camera__viewport[data-camera-phase="blocked"] .signing-camera__glyph,.signing-camera__viewport[data-camera-phase="paused"] .signing-camera__glyph{height:24px;width:24px}
+.signing-camera__viewport[data-camera-phase="blocked"] h2,.signing-camera__viewport[data-camera-phase="paused"] h2{font-size:14px;line-height:20px;font-weight:400}
+.signing-camera__glyph{width:48px;height:48px;display:grid;place-items:center;flex:none}.signing-camera__glyph img{display:block;width:24px;height:24px}
+.signing-camera__placeholder h2{margin:0;font:500 22px/30px EnmeOverlayLexend,Lexend,sans-serif}.signing-camera__placeholder p{margin:0;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary)}
+.signing-camera__placeholder .signing-camera__privacy{font-weight:500}
+.signing-camera__local-label{position:absolute;left:12px;top:12px;background:var(--enme-color-bg-surface);border-radius:12px;padding:4px 8px;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-primary)}
+.signing-camera__controls{position:relative;display:flex;align-items:center;justify-content:center;max-width:100%;width:100%;gap:8px;flex:none}
+.signing-camera__controls .create-conversation-sheet__button-wrap{flex:1;min-width:0}.signing-camera__controls .create-conversation-sheet__button{font:500 16px/22px EnmeOverlayLexend,Lexend,sans-serif;padding-inline:12px}
+.signing-camera__limitation,.signing-camera__boundary{margin:0;width:100%;max-width:350px;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;text-align:center;color:var(--enme-color-text-secondary)}
+.signing-camera__positioning{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%}
+.signing-camera__positioning>div{display:flex;align-items:center;justify-content:center;gap:20px;padding:10px 32px;border-radius:35px;min-height:68px;background:var(--material-button-secondary,rgba(228,238,233,.9));min-width:275px;max-width:100%}
+.signing-camera__unknown{width:48px;height:48px;display:block;flex:none}.signing-camera__unknown img{width:48px;height:48px;display:block}
+.signing-camera__positioning p{margin:0;min-width:130px;text-align:center;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif}.signing-camera__positioning p span{display:block;color:var(--enme-color-text-secondary)}
+.signing-camera__boundary{padding-bottom:8px}
+.signing-camera>.signing-preparation__loading-title{margin:15px 0 0}
+.signing-camera>.signing-camera__consent-skeletons{margin-top:42px}
+.signing-camera__feedback>.signing-camera__consent-skeletons{margin-top:42px}
+@media(prefers-reduced-motion:reduce){.signing-camera *{transition:none!important;animation:none!important}}

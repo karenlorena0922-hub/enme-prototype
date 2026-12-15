@@ -1,0 +1,15 @@
+.lab-device__screen:has(.signing-preparation),.lab-device__screen:has(.speaking-preparation-waiting){display:block;padding:0;background:var(--enme-color-bg-surface)}
+.signing-preparation{position:relative;width:100%;height:100%;background:var(--enme-color-bg-surface);isolation:isolate}
+.signing-preparation__base{height:100%;padding:0 12px calc(20px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;flex-direction:column;overflow-y:auto}
+.signing-preparation .preview-status-bar,.speaking-preparation-waiting .preview-status-bar{width:100%!important;max-width:421px;background:var(--enme-color-bg-surface)}
+.preparation-header{position:relative;display:flex;justify-content:center;align-items:center;height:72px;width:100%;flex:none}
+.preparation-header__close{position:absolute;left:0;top:12px;display:grid;place-items:center;width:48px;height:48px;border:0;border-radius:25px;background:var(--enme-color-bg-subtle);color:var(--enme-color-action-primary);padding:0}
+.preparation-header__close img{display:block;width:24px;height:24px}.preparation-header>img{display:block;width:95px;height:35px;transform:translateX(6.5px)}
+.preparation-header__close:hover{filter:brightness(.97)}.preparation-header__close:active{box-shadow:inset 0 2px 3px #0029261c}
+.signing-preparation__loading-title{height:48px;margin:15px 0;display:flex;align-items:center;justify-content:center;gap:1px;padding-left:27px;width:100%;flex:none}
+.signing-preparation__loading-title>span{width:153px;height:16px;background:#f5f5f5}
+.signing-preparation__camera-space{height:332px;width:100%;border-radius:12px;background:#dadada;flex:none}
+.signing-preparation__skeletons{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;margin-top:57px}
+.signing-preparation__skeletons>div{display:flex;align-items:center;justify-content:center;gap:20px;background:var(--material-button-secondary,rgba(228,238,233,.9));padding:10px 32px;border-radius:35px}
+.signing-preparation__skeletons img{display:block;width:48px;height:48px}.signing-preparation__skeletons span{height:16px;background:#f5f5f5}
+.signing-preparation__error{position:absolute;left:20px;right:20px;top:230px;padding:24px;background:var(--enme-color-bg-surface);border-radius:12px;text-align:center;font:400 16px/24px Lexend,sans-serif}

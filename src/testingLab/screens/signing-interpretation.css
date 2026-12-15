@@ -1,0 +1,33 @@
+/* D-CONV-13 287:2133, interpreting 452:2787 and complete 536:514. */
+@font-face{font-family:EnmeInterpretationInter;src:url('/assets/fonts/Inter-Variable.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+.signing-camera__interpretation-slot:empty{display:none}
+.signing-camera.is-turn{flex:1;min-height:0}
+.signing-camera.is-turn>.signing-camera__title{display:none}
+.signing-camera.is-turn>.signing-camera__interpretation-slot{width:100%;order:0;margin-top:15px}
+.signing-camera.is-turn>.signing-camera__controls{order:1;max-width:100%;width:100%;flex-wrap:wrap;margin-top:-7px}
+.signing-camera.is-turn>.signing-camera__viewport{order:2;width:calc(100% - 24px);margin-top:auto;margin-bottom:32px;border-radius:35px}
+.signing-camera.is-turn>.signing-camera__feedback{display:none}
+.signing-camera__feedback{width:100%;display:contents}
+.signing-turn{width:100%;display:flex;flex-direction:column;align-items:center;gap:15px}
+.signing-turn__status{display:flex;align-items:center;justify-content:center;gap:4px;padding:4px 8px;min-height:38px;border-radius:12px;background:var(--enme-color-status-success-bg,#e3f4ea);font:400 24px/30px Kodchasan,sans-serif;text-align:center}
+.signing-turn__status img{width:48px;height:8px;object-fit:none;object-position:center}
+.signing-turn__card{position:relative;isolation:isolate;width:100%;padding-top:8px;overflow:hidden;border-radius:30px;background:#fafbff}
+.signing-turn__mode{position:absolute;left:25px;right:25px;top:12px;font:400 12px/18px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary);z-index:1}
+.signing-turn__transcript{position:relative;padding:42px 25px 8px;min-height:84px}
+.signing-turn__transcript p{display:inline;margin:0;font:500 24px/34px EnmeInterpretationInter,Inter,sans-serif;color:#9699a8;overflow-wrap:anywhere}
+.signing-turn__transcript{text-align:left}
+.signing-turn__transcript i{display:inline-block;width:2px;height:22px;background:#6ee3c9}
+.signing-turn__waves{position:relative;width:100%;height:95px;overflow:hidden}
+.signing-turn__waves img{position:absolute;left:0;width:450px;height:110px;max-width:none;display:block;top:16px}.signing-turn__waves img:nth-child(2){top:13px}.signing-turn__waves img:nth-child(3){top:22px}
+.signing-turn__border{position:absolute;inset:0;border:3px solid rgba(150,232,237,.75);border-radius:30px;filter:drop-shadow(0 0 5.5px rgba(135,227,232,.2));pointer-events:none}
+.signing-turn.is-complete .signing-turn__transcript{margin:20px;padding:12px 25px;background:var(--enme-color-status-info-bg,#eaf1ff);border-radius:32px 0 32px 32px}
+.signing-turn.is-complete .signing-turn__mode{position:relative;display:block;top:auto;left:auto;right:auto;margin:4px 25px 0}
+.signing-turn.is-complete .signing-turn__transcript p{font:500 28px/36px EnmeOverlayLexend,Lexend,sans-serif;color:#13212b}
+.signing-camera__live-capture{position:absolute;top:24px;left:24px;display:flex;align-items:center;gap:4px;padding:4px;border-radius:12px;background:var(--enme-color-text-secondary);color:white;font:500 18px/24px EnmeOverlayLexend,Lexend,sans-serif}
+.signing-camera__live-capture img{display:block;width:24px;height:24px}
+.signing-camera__capture-mode{margin:0;font:400 12px/18px EnmeOverlayLexend,Lexend,sans-serif;text-align:center;color:var(--enme-color-text-secondary)}
+.signing-camera.is-turn .signing-camera__controls .create-conversation-sheet__button{font-size:16px}
+.signing-camera.is-turn .create-conversation-sheet__button--primary:disabled{background:transparent;color:#b4b4b4;box-shadow:none;opacity:1}
+.signing-camera__pause-turn{flex-basis:100%;min-height:44px;border:0;background:transparent;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-action-primary);cursor:pointer}
+.signing-camera__mode-blocker{margin:0;font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;text-align:center;color:var(--enme-color-text-secondary)}
+.signing-turn__repeat{display:flex;align-items:center;justify-content:center;gap:16px}

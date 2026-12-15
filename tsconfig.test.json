@@ -1,0 +1,21 @@
+{
+ "compilerOptions": {
+  "target": "ES2020",
+  "module": "CommonJS",
+  "moduleResolution": "Node",
+  "outDir": ".test-build",
+  "strict": true,
+  "skipLibCheck": true
+ },
+ "include": [
+  "src/model/**/*.ts",
+  "src/testingLab/BrowserMessageSpeech.ts",
+  "src/speech/**/*.ts",
+  "src/capture/boundedFrameCapture.ts",
+  "src/capture/transport.ts",
+  "src/interpretation/signingModes.ts",
+  "src/testingLab/sessionChannels.ts",
+  "src/testingLab/cameraPermission.ts",
+  "src/testingLab/ActivityHub.ts"
+ ]
+}

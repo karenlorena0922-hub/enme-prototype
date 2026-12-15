@@ -1,0 +1,28 @@
+/* Approved supplied composition, normalized into the existing 440×956 viewport.
+   Tints use the verified Enme mint and surface tokens; the original SVG is untouched. */
+.lab-device__screen:has(>.participant-introduction){background:color-mix(in srgb,var(--lab-mint) 28%,var(--lab-surface))}
+.lab-device-column--speaking .lab-device__screen:has(>.participant-introduction--speaking){background:color-mix(in srgb,var(--lab-mint) 12%,var(--lab-surface))}
+.lab-device__screen .lab-device__placeholder.participant-introduction{
+ display:block;padding:0;background:color-mix(in srgb,var(--lab-mint) 28%,var(--lab-surface));
+}
+.lab-device__screen .lab-device__placeholder.participant-introduction--speaking{
+ background:color-mix(in srgb,var(--lab-mint) 12%,var(--lab-surface));
+}
+.participant-introduction .participant-introduction__composition{
+ position:absolute;top:30.6%;left:0;right:0;display:flex;flex-direction:column;align-items:center;padding:0 24px;text-align:center;
+}
+.lab-device__placeholder.participant-introduction .participant-introduction__logo{
+ display:block;width:168px;height:auto;max-width:100%;flex:none;filter:none;
+}
+.participant-introduction .participant-introduction__role{
+ margin:80px 0 0;font:400 36px/44px Kodchasan,Lexend,sans-serif;letter-spacing:0;color:var(--lab-ink);text-align:center;
+}
+.participant-introduction .participant-introduction__language{
+ margin:24px 0 0;padding:0;max-width:100%;font:400 20px/28px Lexend,sans-serif;color:var(--lab-muted);text-align:center;
+}
+@media(prefers-reduced-motion:no-preference){
+ .participant-introduction__logo,.participant-introduction__role,.participant-introduction__language{animation:participant-introduction-enter 320ms cubic-bezier(.22,1,.36,1) both}
+ .participant-introduction__role{animation-delay:40ms}.participant-introduction__language{animation-delay:80ms}
+}
+@keyframes participant-introduction-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.participant-introduction__logo,.participant-introduction__role,.participant-introduction__language{animation:none;transform:none;opacity:1}}

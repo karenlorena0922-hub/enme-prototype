@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="320" height="227" viewBox="0 0 320 227" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Card body &#194;&#183; concave microphone notch" clip-path="url(#clip0_0_177)">
+<path id="Vector" d="M28 1H292C310 1 319 10.3333 319 29V166C319 186.667 309 197 289 197H236C210 197 204 225 160 225C116 225 110 197 84 197H31C11 197 1 186.667 1 166V29C1 10.3333 10 1 28 1Z" fill="url(#paint0_linear_0_177)" stroke-width="2.5" stroke-linejoin="round" stroke="#9AE7E8"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_177" x1="1" y1="1" x2="211.918" y2="300.429" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9FBFF"/>
+<stop offset="1" stop-color="#F0F7FC"/>
+</linearGradient>
+<clipPath id="clip0_0_177">
+<rect width="320" height="227" fill="white"/>
+</clipPath>
+</defs>
+</svg>

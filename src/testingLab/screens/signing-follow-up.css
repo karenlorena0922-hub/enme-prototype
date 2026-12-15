@@ -1,0 +1,59 @@
+/* Existing D-CONV-18 history/camera, adapted by state without moving the video node. */
+.signing-preparation[hidden]{display:none!important}
+.participant-shell__content:has(>.signing-preparation:not([hidden])){overflow:hidden}
+.signing-preparation__base:has(>.signing-camera){min-height:0;overflow:hidden;padding-bottom:8px}
+.signing-camera{flex:1;min-height:0;gap:8px}
+.signing-camera>.conversation-history.has-camera{order:2;width:100%;flex:1;min-height:0;margin:0;display:block;overflow:hidden;border:1px solid rgba(115,115,115,.2);border-bottom:0;border-radius:24px 24px 0 0;padding:12px}
+.conversation-history__feed{height:100%;min-height:0;min-width:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:4px 2px 8px;scroll-padding:8px}
+.conversation-history__feed::-webkit-scrollbar{display:none}
+.conversation-history__feed:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:-3px}
+.conversation-history.has-camera .conversation-history__message.is-peer{max-width:333px;padding:16px 24px;font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-primary)}
+.conversation-history.has-camera .conversation-history__message.is-own{max-width:330px}
+.conversation-history__camera-row{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;float:right;width:192px;gap:0;margin:0 0 12px 12px;min-height:0;min-width:0}
+.conversation-history__camera-controls{flex:none;min-width:0;text-align:center;width:100%}
+.conversation-history__camera-controls button{min-height:44px;max-width:100%;padding:4px 8px;border:0;background:transparent;color:var(--enme-color-action-primary);font:400 14px/20px EnmeOverlayLexend,Lexend,sans-serif;cursor:pointer}
+.conversation-history__camera-controls button:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:-3px}
+.signing-camera .conversation-history__camera-row>.signing-camera__viewport{height:249px;width:192px;flex:none;max-width:100%;min-height:0;border-radius:12px;align-self:flex-end;margin:0}
+.signing-camera[data-camera-layout="ready"] .conversation-history__camera-row>.signing-camera__viewport,.signing-camera[data-camera-layout="active"] .conversation-history__camera-row>.signing-camera__viewport{width:100%;height:300px;border-radius:24px}
+.signing-camera[data-camera-layout="active"] .conversation-history__camera-controls,.signing-camera[data-camera-layout="ready"] .conversation-history__camera-controls{display:none}
+.signing-camera .signing-camera__video{object-fit:contain}
+.signing-camera[data-camera-layout="compact"] .signing-camera__video{object-fit:cover}
+.signing-camera.is-follow-up>.signing-camera__title,.signing-camera.is-follow-up>.signing-preparation__loading-title,.signing-camera.is-follow-up>.signing-camera__feedback{display:none}
+.signing-camera.is-follow-up>.signing-camera__interpretation-slot{order:0;width:100%;margin:8px 0 0}
+.signing-camera.is-follow-up .signing-turn{gap:8px}
+.signing-camera.is-follow-up[data-signing-phase="ready"] .signing-turn__card{display:none}
+.signing-camera>.signing-camera__controls{order:1;margin:0!important;gap:10px;flex-wrap:wrap}
+.signing-camera .signing-camera__pause-turn{display:none}
+.signing-camera .signing-camera__placeholder{inset:0;width:100%;height:100%;min-height:0;padding:12px;gap:8px;overflow-y:auto;border-radius:12px}
+.signing-camera .signing-camera__placeholder h2{font-size:14px;line-height:20px}
+.signing-camera .signing-camera__placeholder p{font-size:12px;line-height:18px}
+.signing-camera .signing-camera__glyph{width:24px;height:24px}
+.signing-camera[data-camera-layout="compact"] .signing-camera__live-capture{top:auto;bottom:10px;left:50%;transform:translateX(-50%);font-size:14px;line-height:20px}
+.signing-camera__simulation{order:3;flex:none;margin:0;padding:2px 0;font:400 12px/18px EnmeOverlayLexend,Lexend,sans-serif;color:var(--enme-color-text-secondary);text-align:center}
+.signing-camera[data-interpretation-mode="MOCK"] .signing-camera__capture-mode,.signing-camera[data-interpretation-mode="MOCK"] .signing-sent__mode{display:none}
+.signing-turn .signing-turn__mode.sr-only,.repair-review .repair-review__provenance.sr-only{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;clip:rect(0,0,0,0)!important;overflow:hidden!important}
+.signing-turn__transcript{padding-top:24px}
+.signing-camera .signing-turn.is-complete .signing-turn__transcript{margin:16px}
+@media(prefers-reduced-motion:no-preference){
+ .signing-camera .conversation-history__camera-row>.signing-camera__viewport{transition:width 320ms cubic-bezier(.2,.7,.2,1),height 320ms cubic-bezier(.2,.7,.2,1),border-radius 320ms ease-out}
+}
+@media(prefers-reduced-motion:reduce){.signing-camera>.conversation-history.has-camera,.signing-camera .conversation-history__camera-row>.signing-camera__viewport{transition:none!important}}
+
+/* Preserve the approved first camera screen order before a conversation turn. */
+.signing-camera:not(.is-turn):not(.is-follow-up)>.conversation-history.has-camera{order:0}
+.signing-camera:not(.is-turn):not(.is-follow-up)>.signing-camera__feedback>*{order:3}
+.signing-preparation__base:has(>.signing-camera:not(.is-turn):not(.is-follow-up)){overflow-y:auto;scrollbar-width:none}
+/* The latest two messages lead into the same camera, with older bubbles flowing beside it. */
+.conversation-history.has-camera .conversation-history__feed ol{display:flow-root}
+.conversation-history.has-camera .conversation-history__message{display:flow-root;width:auto;min-width:0;margin:0 0 10px;min-height:0;overflow-wrap:anywhere}
+.conversation-history.has-camera .conversation-history__message.is-own{margin-left:auto}
+.conversation-history.has-camera .conversation-history__message.is-peer{margin-right:auto}
+.conversation-history.has-camera .conversation-history__feed ol::after{content:"";display:block;clear:both}
+.signing-camera>.conversation-history.has-camera.is-empty{padding:0;border:0;flex:none;min-height:0;height:auto}
+.conversation-history.has-camera.is-empty .conversation-history__feed{height:auto}
+.conversation-history.has-camera.is-empty .conversation-history__camera-row{margin-bottom:0}
+.conversation-history.has-camera.is-camera-expanded .conversation-history__feed ol{display:flex;flex-direction:column}
+.conversation-history.has-camera.is-camera-expanded .conversation-history__camera-row{order:-1;float:none;align-self:stretch;width:100%;margin:0 0 12px;flex:none}
+.conversation-history.has-camera.is-camera-expanded .conversation-history__camera-controls{display:none}
+.signing-camera .conversation-history.is-camera-expanded .signing-camera__viewport{width:100%;height:300px;border-radius:24px}
+

@@ -1,0 +1,11 @@
+/* Figma 958:3732 / 1048:6136: original compact history box and 15px Lexend bubbles. */
+.conversation-history{width:100%;min-height:100px;flex:1;min-width:0;border:2px solid var(--enme-color-status-info-bg,#eaf1ff);border-bottom:0;border-radius:32px 32px 0 0;background:var(--enme-color-bg-glass,rgba(255,255,255,.92));padding:20px 16px;margin-top:16px;overflow-y:auto;overscroll-behavior:contain;text-align:left}
+.conversation-history ol{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0;padding:0}
+.conversation-history__message{max-width:285px;min-height:89px;padding:14px 16px;display:block;align-content:center;color:#1a2933;font:500 15px/1.28 EnmeOverlayLexend,Lexend,sans-serif;overflow-wrap:anywhere;white-space:pre-wrap}
+.conversation-history__message.is-own{align-self:flex-end;background:var(--enme-color-bg-subtle,#e4eee9);border-radius:45px 0 45px 45px}
+.conversation-history__message.is-peer{align-self:flex-start;background:var(--enme-color-status-info-bg,#eaf1ff);border-radius:0 45px 45px 45px}
+.conversation-history:focus-visible{outline:3px solid var(--enme-color-action-primary);outline-offset:-3px}
+.speaking-incoming>.conversation-history{min-height:180px}
+.speaking-conversation__base>.conversation-history{margin-top:12px}
+
+.conversation-history--deaf .conversation-history__message.is-own{max-width:305px;padding:24px 32px;font:400 16px/24px EnmeOverlayLexend,Lexend,sans-serif;color:#000;text-align:right}

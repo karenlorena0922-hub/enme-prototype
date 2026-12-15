@@ -1,0 +1,7 @@
+.signing-preparation__skeletons.is-loading img{animation:preparation-spinner 1200ms linear infinite}
+.get-ready__sheet{transform:translateY(var(--sheet-drag,0px));animation:preparation-sheet-in 300ms ease-out both;transition:transform 240ms ease-out}
+.get-ready__sheet.is-dragging{animation:none;transition:none}.get-ready.is-closing .get-ready__sheet{animation:preparation-sheet-out 240ms ease-in both}
+@keyframes preparation-spinner{to{transform:rotate(360deg)}}
+@keyframes preparation-sheet-in{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@keyframes preparation-sheet-out{to{opacity:0;transform:translateY(100%)}}
+@media(prefers-reduced-motion:reduce){.signing-preparation *, .get-ready *, .preparation-end *{animation:none!important;transition:none!important}}

@@ -1,0 +1,10 @@
+.camera-tracking{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.camera-tracking__guide,.camera-tracking__box{position:absolute;display:block;pointer-events:none}
+.camera-tracking__guide{color:var(--enme-color-bg-surface,#fff)}
+.camera-tracking__box{left:0;top:0;color:var(--enme-color-decor-glow,#9ce5d1);transition:transform 160ms linear,width 160ms linear,height 160ms linear}
+/* Reposition the four original SVG quadrants without stretching their strokes. */
+.camera-tracking__corner{position:absolute;width:16px;height:16px;background:currentColor;mask-image:url('/assets/signing-preparation/maximize.svg');mask-size:32px 32px;mask-repeat:no-repeat}
+.camera-tracking__guide .camera-tracking__corner{width:24px;height:24px;mask-size:48px 48px}
+.camera-tracking__corner.tl{left:0;top:0;mask-position:left top}.camera-tracking__corner.tr{right:0;top:0;mask-position:right top}
+.camera-tracking__corner.bl{left:0;bottom:0;mask-position:left bottom}.camera-tracking__corner.br{right:0;bottom:0;mask-position:right bottom}
+@media(prefers-reduced-motion:reduce){.camera-tracking__box{transition:none}}

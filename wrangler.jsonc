@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "enme-i1-local",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-10-30",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "SESSIONS", "class_name": "SessionDO" }
+    ]
+  },
+  "exports": {
+    "SessionDO": { "type": "durable-object", "storage": "sqlite" }
+  }
+}
